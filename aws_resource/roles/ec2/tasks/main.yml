@@ -1,0 +1,12 @@
+
+---
+- name: start and ec2 instance
+  amazon.aws.ec2_instance:
+    name: "ec2_instance_1"
+    instance_type: "{{ type }}"
+    security_group: default
+    region: ap-south-1
+    state: absent
+    image_id: ami-01a00762f46d584a1
+    tags:
+      Environment: Testing
